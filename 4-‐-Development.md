@@ -1,1 +1,3 @@
 # Customization
+
+You can create one app with your custom title, app id, colors and icons. Just rename the folder `_config` to `config` and replace the icons in it. The names of the icons should not be changed. Update the color-scheme with your colors and update the parameters in `app.cfg`. Then run the `./customize` script to update the projects. To buidl and deploy your app [check the offical documentation](https://docs.flutter.dev/deployment).
